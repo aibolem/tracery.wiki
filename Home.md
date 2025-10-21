@@ -9,3 +9,6 @@ https://aibolem.github.io/tracery/
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/db92622e-a98d-470d-8b2f-7f51c3c66eec" />
 
+main branch tests on:
+
+https://github.com/ibanknatoPrad/tracery
